@@ -1,21 +1,11 @@
-<div class="page">
-  <app-header></app-header>
+<app-header></app-header>
 
-  <div class="middle">
-    <app-sidemenu (clickedItem)="onMenuChange($event)"></app-sidemenu>
+<div class="middle">
+  <app-sidemenu></app-sidemenu>
 
-    <div class="content">
-      @if (selectedMenu === 'home') {
-    <app-home></app-home>
-  } @else if (selectedMenu === 'services') {
-    <app-services></app-services>
-  } @else if (selectedMenu === 'products') {
-    <app-products></app-products>
-  } @else if (selectedMenu === 'contact') {
-    <app-contact></app-contact>
-  }
-    </div>
+  <div class="content">
+    <router-outlet></router-outlet>
   </div>
-
-  <app-footer></app-footer>
 </div>
+
+<app-footer></app-footer>

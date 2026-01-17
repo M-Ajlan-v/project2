@@ -12,6 +12,13 @@
   border-bottom: 1px solid #ddd;
 }
 
-.menu li:hover{
-    background-color: #cacaca;
+.menu li a {
+  color: #333; 
+  display: block; 
+  text-decoration: none;
+
+}
+
+.menu li:hover {
+  background-color: #cacaca;
 }
